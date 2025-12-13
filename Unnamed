@@ -1,0 +1,1 @@
+local a=game:GetService"StarterGui"if setclipboard then setclipboard("loadstring(game:HttpGet'x.gd/tM48D')()")end pcall(function()a:SetCore("SendNotification",{Title="Leme GUI V2",Text="正常にコピーされました。",Duration=10})end)
